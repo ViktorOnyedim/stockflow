@@ -46,7 +46,7 @@ class HandleInertiaRequests extends Middleware
             'auth' => [
                 'user' => $user,
                 'permissions' => [
-                    'can_manage_users' => $user?->role() === UserRole::ADMIN,
+                    'can_manage_users' => $user?->role === UserRole::ADMIN,
                     'can_manage_stock' => in_array($user?->role, [
                         UserRole::ADMIN,
                         UserRole::MANAGER,
